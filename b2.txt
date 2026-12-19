@@ -106,7 +106,7 @@
       "api": "csp_SportAiWweGuard",
       "searchable": 0,
       "changeable": 0,
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/18/2dc2895ed77d94cfb368acd4bae8cde7.jpg;md5;eccfaa9c5738fe1b4941586f8558416b"
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e"
     },
     {
       "key": "ysdq",
